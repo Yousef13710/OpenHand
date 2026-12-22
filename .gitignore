@@ -1,0 +1,20 @@
+# Privacy: never commit snapshots, images, videos, or capture logs
+snapshots/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.avi
+diag_capture.jsonl
+review_results.json
+
+# Python virtual env & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Downloaded MediaPipe model (auto-downloaded on first run)
+models/
