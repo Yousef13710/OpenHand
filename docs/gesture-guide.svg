@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0E17"/>
+      <stop offset="100%" stop-color="#111626"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151B2E"/>
+      <stop offset="100%" stop-color="#0F1422"/>
+    </linearGradient>
+    <linearGradient id="portalGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3BF5FF" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#FF4FD8" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="portalBack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF4FD8" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#5B21B6" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.70"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.70"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.70"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.72"/>
+    </linearGradient>
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="scanlines" width="4" height="6" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="660" rx="20" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="658" rx="19" fill="none" stroke="#25304D" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="44" y="48" fill="#E2E8F0" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="1.5">GESTURE CONTROLS</text>
+  <text x="1156" y="48" text-anchor="end" fill="#64748B" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="1">OPENHAND  •  4-FINGER AR PORTAL</text>
+
+  <!-- ==================== PANEL 1: PINCH & PULL ==================== -->
+  <g transform="translate(36, 72)">
+    <rect width="548" height="266" rx="16" fill="url(#cardBg)" stroke="#263354" stroke-width="1.5"/>
+    <rect x="18" y="16" width="28" height="28" rx="8" fill="#0EA5E9" fill-opacity="0.2" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="32" y="35" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800">1</text>
+    <text x="58" y="35" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" letter-spacing="0.6">PINCH &amp; PULL TO OPEN</text>
+    <text x="18" y="246" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="13">Touch both thumbs + index fingers together, then pull apart to spawn.</text>
+
+    <!-- Left stage: 4 fingers touching spark -->
+    <g transform="translate(88, 138)">
+      <circle cx="0" cy="0" r="24" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <circle cx="0" cy="0" r="9" fill="#38BDF8" filter="url(#glowCyan)"/>
+      <circle cx="0" cy="0" r="4" fill="#FFFFFF"/>
+      <!-- Left hand skeleton -->
+      <path d="M-56,36 L-30,10 L-8,-6 M-56,36 L-34,22 L-8,8" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Right hand skeleton -->
+      <path d="M56,36 L30,10 L8,-6 M56,36 L34,22 L8,8" fill="none" stroke="#F472B6" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="-8" cy="-6" r="4" fill="#FFFFFF"/>
+      <circle cx="-8" cy="8" r="4" fill="#FFFFFF"/>
+      <circle cx="8" cy="-6" r="4" fill="#FFFFFF"/>
+      <circle cx="8" cy="8" r="4" fill="#FFFFFF"/>
+      <text x="0" y="-34" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">ARMED</text>
+    </g>
+
+    <!-- Arrow -->
+    <g transform="translate(178, 138)">
+      <line x1="0" y1="0" x2="48" y2="0" stroke="#64748B" stroke-width="2" stroke-dasharray="4 3"/>
+      <polygon points="48,-6 60,0 48,6" fill="#38BDF8"/>
+    </g>
+
+    <!-- Right stage: pulled open portal -->
+    <g transform="translate(384, 138)">
+      <polygon points="-92,-48 92,-48 92,48 -92,48" fill="url(#portalGrad)"/>
+      <polygon points="-92,-48 92,-48 92,48 -92,48" fill="url(#scanlines)"/>
+      <!-- Outward pull arrows -->
+      <path d="M-104,-54 L-118,-62 M92,-48 L114,-60 M-104,54 L-118,62 M104,54 L118,62" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      <!-- 4 finger dots -->
+      <circle cx="-92" cy="-48" r="5.5" fill="#FFFFFF" stroke="#38BDF8" stroke-width="2" filter="url(#glowSoft)"/>
+      <circle cx="92" cy="-48" r="5.5" fill="#FFFFFF" stroke="#F472B6" stroke-width="2" filter="url(#glowSoft)"/>
+      <circle cx="92" cy="48" r="5.5" fill="#FFFFFF" stroke="#F472B6" stroke-width="2" filter="url(#glowSoft)"/>
+      <circle cx="-92" cy="48" r="5.5" fill="#FFFFFF" stroke="#38BDF8" stroke-width="2" filter="url(#glowSoft)"/>
+      <!-- Minimal hand silhouettes -->
+      <path d="M-126,18 L-108,-18 L-92,-48 M-126,18 L-108,36 L-92,48" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M126,18 L108,-18 L92,-48 M126,18 L108,36 L92,48" fill="none" stroke="#F472B6" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="0" y="5" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">LIVE PORTAL</text>
+    </g>
+  </g>
+
+  <!-- ==================== PANEL 2: 3D TWIST ==================== -->
+  <g transform="translate(616, 72)">
+    <rect width="548" height="266" rx="16" fill="url(#cardBg)" stroke="#263354" stroke-width="1.5"/>
+    <rect x="18" y="16" width="28" height="28" rx="8" fill="#A855F7" fill-opacity="0.2" stroke="#C084FC" stroke-width="1.2"/>
+    <text x="32" y="35" text-anchor="middle" fill="#C084FC" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800">2</text>
+    <text x="58" y="35" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" letter-spacing="0.6">3D RIBBON TWIST</text>
+    <text x="18" y="246" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="13">Spin hands in opposite directions — frame twists in 3D, fill stays unwarped.</text>
+
+    <g transform="translate(274, 142)">
+      <!-- Smooth S-curve twisted 3D ribbon (left front cyan, right back magenta) -->
+      <path d="M-150,-54 C-75,-54 -35,-10 0,0 C-35,10 -75,54 -150,54 Z" fill="url(#portalGrad)"/>
+      <path d="M0,0 C35,-10 75,-54 150,-54 L150,54 C75,54 35,10 0,0 Z" fill="url(#portalBack)"/>
+      <path d="M-150,-54 C-75,-54 -35,-10 0,0 C35,10 75,54 150,54" fill="none" stroke="#38BDF8" stroke-width="2" opacity="0.65"/>
+      <path d="M-150,54 C-75,54 -35,10 0,0 C35,-10 75,-54 150,-54" fill="none" stroke="#F472B6" stroke-width="2" opacity="0.65"/>
+
+      <!-- Curved rotation arrows on left & right -->
+      <path d="M-182,-24 A34,34 0 0,1 -182,24" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+      <polygon points="-186,20 -179,32 -175,19" fill="#38BDF8"/>
+      <path d="M182,24 A34,34 0 0,1 182,-24" fill="none" stroke="#F472B6" stroke-width="2.5" stroke-linecap="round"/>
+      <polygon points="186,-20 179,-32 175,-19" fill="#F472B6"/>
+
+      <!-- 4 corner fingertips -->
+      <circle cx="-150" cy="-54" r="5.5" fill="#FFFFFF" stroke="#38BDF8" stroke-width="2"/>
+      <circle cx="-150" cy="54" r="5.5" fill="#FFFFFF" stroke="#38BDF8" stroke-width="2"/>
+      <circle cx="150" cy="-54" r="5.5" fill="#FFFFFF" stroke="#F472B6" stroke-width="2"/>
+      <circle cx="150" cy="54" r="5.5" fill="#FFFFFF" stroke="#F472B6" stroke-width="2"/>
+      <text x="-84" y="4" text-anchor="middle" fill="#E0F2FE" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">FRONT</text>
+      <text x="84" y="4" text-anchor="middle" fill="#FCE7F3" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">BACK</text>
+    </g>
+  </g>
+
+  <!-- ==================== PANEL 3: DOUBLE-PINKY PIN ==================== -->
+  <g transform="translate(36, 362)">
+    <rect width="548" height="266" rx="16" fill="url(#cardBg)" stroke="#263354" stroke-width="1.5"/>
+    <rect x="18" y="16" width="28" height="28" rx="8" fill="#EAB308" fill-opacity="0.2" stroke="#FACC15" stroke-width="1.2"/>
+    <text x="32" y="35" text-anchor="middle" fill="#FACC15" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800">3</text>
+    <text x="58" y="35" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" letter-spacing="0.6">DOUBLE-PINKY PIN</text>
+    <text x="18" y="246" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="13">Hold both hands still &amp; quickly flick both pinkies inward to float in mid-air.</text>
+
+    <g transform="translate(274, 138)">
+      <!-- Floating pinned portal -->
+      <polygon points="-112,-46 112,-46 112,46 -112,46" fill="url(#goldGrad)"/>
+      <polygon points="-112,-46 112,-46 112,46 -112,46" fill="url(#scanlines)"/>
+      <!-- 4 subtle gold pinned dots -->
+      <circle cx="-112" cy="-46" r="5" fill="#FACC15" filter="url(#glowSoft)"/>
+      <circle cx="112" cy="-46" r="5" fill="#FACC15" filter="url(#glowSoft)"/>
+      <circle cx="112" cy="46" r="5" fill="#FACC15" filter="url(#glowSoft)"/>
+      <circle cx="-112" cy="46" r="5" fill="#FACC15" filter="url(#glowSoft)"/>
+
+      <!-- Left pinky flick visual -->
+      <g transform="translate(-172, 8)">
+        <rect x="-24" y="-22" width="48" height="44" rx="10" fill="#1E293B" stroke="#334155"/>
+        <path d="M-8,12 L-8,-12" stroke="#FACC15" stroke-width="3" stroke-linecap="round"/>
+        <path d="M-8,-12 Q10,-12 12,4" fill="none" stroke="#FACC15" stroke-width="2" stroke-dasharray="3 2"/>
+        <polygon points="8,2 14,10 17,0" fill="#FACC15"/>
+        <text x="0" y="38" text-anchor="middle" fill="#FDE047" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700">L PINKY</text>
+      </g>
+
+      <!-- Right pinky flick visual -->
+      <g transform="translate(172, 8)">
+        <rect x="-24" y="-22" width="48" height="44" rx="10" fill="#1E293B" stroke="#334155"/>
+        <path d="M8,12 L8,-12" stroke="#FACC15" stroke-width="3" stroke-linecap="round"/>
+        <path d="M8,-12 Q-10,-12 -12,4" fill="none" stroke="#FACC15" stroke-width="2" stroke-dasharray="3 2"/>
+        <polygon points="-8,2 -14,10 -17,0" fill="#FACC15"/>
+        <text x="0" y="38" text-anchor="middle" fill="#FDE047" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700">R PINKY</text>
+      </g>
+
+      <text x="0" y="-56" text-anchor="middle" fill="#FACC15" font-family="Segoe UI, sans-serif" font-size="12" font-weight="800" letter-spacing="1.5">PINNED</text>
+      <text x="0" y="5" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">FLOATS HANDS-FREE</text>
+    </g>
+  </g>
+
+  <!-- ==================== PANEL 4: RECAPTURE ==================== -->
+  <g transform="translate(616, 362)">
+    <rect width="548" height="266" rx="16" fill="url(#cardBg)" stroke="#263354" stroke-width="1.5"/>
+    <rect x="18" y="16" width="28" height="28" rx="8" fill="#22C55E" fill-opacity="0.2" stroke="#4ADE80" stroke-width="1.2"/>
+    <text x="32" y="35" text-anchor="middle" fill="#4ADE80" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800">4</text>
+    <text x="58" y="35" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" letter-spacing="0.6">RECAPTURE (AFTER 5s)</text>
+    <text x="18" y="246" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="13">Align all 4 fingers on the green corner dots + click both pinkies once.</text>
+
+    <g transform="translate(274, 138)">
+      <polygon points="-112,-46 112,-46 112,46 -112,46" fill="url(#greenGrad)"/>
+      <polygon points="-112,-46 112,-46 112,46 -112,46" fill="url(#scanlines)"/>
+
+      <!-- 4 green aligned lock rings -->
+      <circle cx="-112" cy="-46" r="11" fill="none" stroke="#4ADE80" stroke-width="2" opacity="0.75"/>
+      <circle cx="-112" cy="-46" r="5" fill="#4ADE80" filter="url(#glowSoft)"/>
+      <circle cx="112" cy="-46" r="11" fill="none" stroke="#4ADE80" stroke-width="2" opacity="0.75"/>
+      <circle cx="112" cy="-46" r="5" fill="#4ADE80" filter="url(#glowSoft)"/>
+      <circle cx="112" cy="46" r="11" fill="none" stroke="#4ADE80" stroke-width="2" opacity="0.75"/>
+      <circle cx="112" cy="46" r="5" fill="#4ADE80" filter="url(#glowSoft)"/>
+      <circle cx="-112" cy="46" r="11" fill="none" stroke="#4ADE80" stroke-width="2" opacity="0.75"/>
+      <circle cx="-112" cy="46" r="5" fill="#4ADE80" filter="url(#glowSoft)"/>
+
+      <!-- Hands aligned back onto corners -->
+      <path d="M-150,16 L-130,-18 L-112,-46 M-150,16 L-130,34 L-112,46" fill="none" stroke="#4ADE80" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M150,16 L130,-18 L112,-46 M150,16 L130,34 L112,46" fill="none" stroke="#4ADE80" stroke-width="2.5" stroke-linecap="round"/>
+
+      <text x="0" y="-56" text-anchor="middle" fill="#4ADE80" font-family="Segoe UI, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">ALIGNED • CLICK PINKIES</text>
+      <text x="0" y="5" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">5s LOCK • 5s RE-PIN</text>
+    </g>
+  </g>
+</svg>

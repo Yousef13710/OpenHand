@@ -1,4 +1,4 @@
-# Privacy: never commit snapshots, images, videos, or capture logs
+# Privacy: never commit snapshots, camera photos, videos, or capture logs
 snapshots/
 *.png
 *.jpg
@@ -9,6 +9,12 @@ snapshots/
 *.avi
 diag_capture.jsonl
 review_results.json
+
+# Allow custom non-camera README illustrations inside docs/
+!docs/
+!docs/*.jpg
+!docs/*.png
+!docs/*.svg
 
 # Python virtual env & caches
 .venv/
